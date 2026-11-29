@@ -201,3 +201,11 @@ made from them yourself.
 RiftWii exists for preservation, and to move Wii development forward:
 out of the stone age of needing an aging disc in an aging drive every
 time you want to play.
+
+
+---
+
+## Contact
+
+- Email: quatricsoftware@gmail.com
+- Discord: https://discord.gg/GDsUqK498S
